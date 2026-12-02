@@ -2,7 +2,7 @@
 
 Thank you for your interest in improving FIDO Alliance's Agentic Authentication specification. This repository collects public feedback as well as hosts the working versions of the architecture. This document explains how to submit feedback and what happens after you do.
 
-By participating in this project, you agree to follow our [Code of Conduct](COC.md).
+By participating in this project, you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## How Public Feedback Works
 
