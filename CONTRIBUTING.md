@@ -1,6 +1,6 @@
 # Contributing Feedback to FIDO Alliance
 
-Thank you for your interest in improving FIDO Alliance's Credential Manager Reference Architecture. This repository collects public feedback as well as hosts the working versions of the architecture. This document explains how to submit feedback and what happens after you do.
+Thank you for your interest in improving FIDO Alliance's Agentic Authentication specification. This repository collects public feedback as well as hosts the working versions of the architecture. This document explains how to submit feedback and what happens after you do.
 
 By participating in this project, you agree to follow our [Code of Conduct](COC.md).
 
@@ -10,14 +10,14 @@ Public feedback is accepted **through GitHub issues**.
 
 This architecture is developed by FIDO Alliance working groups. Working group members will review public feedback and decide whether and how to address it in future versions of the architecture.
 
-If you are a FIDO Alliance member, you can take part directly in the architecture development through your working group. 
+If you are a FIDO Alliance member, you can take part directly in the specification through your working group. 
 
 If you are not a member and would like to take part more directly, please goto our website [FIDO Alliance](https://fidoalliance.org/alliance-membership/) to find out more about FIDO Alliance membership and our mission.
 
 ## Before You Submit a New Issue
 
 - **Search existing issues** to see if your feedback has already been raised. If it has, add a comment or a 👍 reaction instead of opening a duplicate.
-- **Check that you are looking at the latest version** of the architecture.
+- **Check that you are looking at the latest version** of the specification.
 - **Do not report security vulnerabilities in public issues.** Reach out to <help@fidoalliance.org> with the details.
 - **Do not include confidential or proprietary information** in your feedback. Everything posted in this repository is public.
 
