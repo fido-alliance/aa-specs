@@ -1,0 +1,10 @@
+{
+    "ExampleBiblioSpec": {
+        "authors": ["Adam Smith", "Jane Doe"],
+        "date": "20 October 2026",
+        "publisher": "FIDO Alliance",
+        "status": "Working Draft",
+        "title": "Example Specification",
+        "href": "https://fidoalliance.org/specs/example/example-spec-v1.0-wd-20261020.html"
+    }
+}

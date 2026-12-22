@@ -4,3 +4,5 @@ release
 .vscode
 *.include
 biblio.json
+output
+pages
